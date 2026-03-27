@@ -1,0 +1,17 @@
+{
+  "name": "PadelPro",
+  "short_name": "PadelPro",
+  "description": "Reserva tu clase de pádel fácil y rápido",
+  "start_url": "/padel-app/",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#39d353",
+  "icons": [
+    {
+      "src": "/padel-app/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
